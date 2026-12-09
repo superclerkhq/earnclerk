@@ -63,10 +63,10 @@ export const Chip = ({ active, onClick, children }: { active: boolean; onClick: 
   </button>
 )
 
-/** Earnclerk's mark, an E, in the text colour: the path public/favicon.svg draws. */
+/** Earnclerk's mark, a coin turning, in the text colour: the path public/favicon.svg draws. */
 export const Mark = ({ className }: { className: string }) => (
   <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden className={className}>
-    <path d="M10 4H22A6 6 0 0 1 28 10V10.6H14.7A1.7 1.7 0 0 0 14.7 14H28V18H14.7A1.7 1.7 0 0 0 14.7 21.4H28V22A6 6 0 0 1 22 28H10A6 6 0 0 1 4 22V10A6 6 0 0 1 10 4Z" />
+    <path d="M13.5 3.5a8 12.5 0 1 0 0 25a8 12.5 0 1 0 0-25Z M17.98 3.53A8 12.5 0 1 1 17.98 28.47A9.6 14.1 0 0 0 17.98 3.53Z" />
   </svg>
 )
 
